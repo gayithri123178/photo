@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            display: flex;
+            border: 2px solid black;
+            justify-content:space-between;
+            align-items: center;
+            padding: 20px;
+            background-color:palevioletred;
+            position:sticky;
+            top:0;
+            gap:20px;
+            margin-bottom: 20px;
+            color:white;
+        }
+        nav img{
+            height: 80px;
+            width: 80px;
+            border-radius: 50%;
+            transition:.5sec;
+        }
+        nav img:hover{
+            transform: scale(1.5);
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+            gap:20px;
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        nav ul li a:hover{
+            color: blueviolet;
+            text-decoration: underline;
+        }
+        #product{
+            width: 65vw;
+            height: 70vh;
+            border: 2px solid black;
+            display: flex;
+            flex-direction:column ;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background-color:palevioletred;
+            color: white;
+            border-radius: 20px;
+            gap: 15px;
+            margin-bottom: 20px;
+
+
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+         }
+         .book-btn{
+            padding: 20px;
+            border-radius: 20px;
+            color: white;
+            border: none;
+            border: 2px solid black;
+            background-color:slateblue;
+            align-items: center;
+            font-size: 16px;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+        button:hover{
+            background-color:yellow;
+        
+        }
+        .btn-container{
+            display: flex;
+            justify-content: center;
+            margin:10px ;
+        }
+          #about{
+            width: 65vw;
+            height: 60vh;
+            border: 2px solid black;
+            display: flex;
+            flex-direction:column ;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background-color:palevioletred;
+            color: white;
+             margin: auto;
+            gap: 15px;
+            margin-bottom: 20px;
+          }
+        .contact{
+            width: 68vw;
+            height: 40vh;
+            color:white;
+            font-size: 30px;
+            background-color:palevioletred;
+            border: 2px solid black;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: auto;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        footer{
+            background-color: palevioletred;
+            border: 2px solid black;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <img src="camera.jpg"alt>
+        <h1>malenada siri photography</h1>
+        <ul>
+            <li><a href="#product">product</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#contact">contact</a></li>
+            <li><a href="#footer">footer</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div class="card">
+        </div>
+        <section id="product">
+            <h1>capture your moments</h1>
+            <img src="canva.jpg" alt="Sony Camera" width="250" height="250">
+                <h2>Sony Alpha A6400</h2>
+                <p>Price: ₹1,00,599</p>
+        </section>
+    </div>
+    <!-- <section>
+        <div class="btn-container">
+            <button class=" book-btn">Book Now</button>
+        </div>
+    </section> -->
+     <section id="about">
+        <div>
+            <h1 class="heading" >about us</h1>
+            <h2 class="heading">Beginner Camera</h2>
+            <p>If you meant something more specific—such as DSLR cameras, mobile photography accessories, studio equipment, drones, or products to sell in a photography business—let me know and I can tailor the recommendations.</p>
+            <ul>
+                <li>A mirrorless camera</li>
+                <li>A sturdy tripod</li>
+                <li>A camera backpack</li>
+                <li> One LED light or softbox</li>
+                <li>Extra batteries and memory cards</li>
+            </ul>
+        </div>
+    </section>
+    <section>
+        <div class="btn-container">
+            <button class=" book-btn">Book Now</button>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="contact">
+            <h5>contact us</h5>
+            <input type="text" placeholder="enter your name" required><br>
+            <input type="tel" placeholder="enter your phone" required><br>
+            <input type="addres" placeholder="enter your addres" required><br>
+        </div>
+    </section>
+    <section id="footer">
+        <footer>
+            <p>&copy; 2027 Camera Store. All Rights Reserved.</p>
+        </footer>
+    </section>
+</body>
+</html>
+</body>
+</html>
